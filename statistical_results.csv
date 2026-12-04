@@ -1,0 +1,11 @@
+Analysis,Variable,Result,Interpretation
+Skewness,Sepal Length,0.3149,Approximately Symmetrical
+Skewness,Sepal Width,0.3190,Approximately Symmetrical
+Skewness,Petal Length,-0.2749,Approximately Symmetrical
+Skewness,Petal Width,-0.1030,Approximately Symmetrical
+Outlier Detection,Sepal Length,0,No outliers detected
+Outlier Detection,Sepal Width,4,4 outliers detected
+Outlier Detection,Petal Length,0,No outliers detected
+Outlier Detection,Petal Width,0,No outliers detected
+ANOVA,Petal Length F-statistic,1180.1612,Significant difference between species means
+ANOVA,Petal Length P-value,Less than 0.05,Reject the null hypothesis

@@ -1,0 +1,6 @@
+ONE-WAY ANOVA RESULTS
+===================================
+F-statistic: 1180.1612
+P-value: 0.0000000000
+Significance Level: 0.05
+Conclusion: Reject the null hypothesis. At least one species has a significantly different mean petal length.
